@@ -1,0 +1,70 @@
+@use "../utilities/variables" as *;
+
+.general-textarea {
+  .p-textarea.p-component {
+    width: 100%;
+    border: 1px solid #d7dae2;
+    border-radius: 4px !important;
+    padding: 12px !important;
+    box-shadow: none;
+    &::placeholder {
+      color: $text-disabled !important;
+    }
+    &:focus {
+      border: 1px solid $secondary !important;
+    }
+    &:hover {
+      border: 1px solid #d7dae2;
+    }
+  }
+  &.form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    label {
+      font-size: $font-size-12;
+      line-height: 17px;
+      letter-spacing: 0;
+      font-family: "heading-pro-treble-bold";
+      color: $color-1a1a29;
+    }
+    .p-textarea.p-component {
+      border: none;
+    }
+    &.dialog {
+      .p-textarea.p-component {
+        background-color: $color-f5f6fa !important;
+      }
+    }
+    &.white {
+      &.dialog {
+        .p-textarea.p-component {
+          background-color: $color-white !important;
+        }
+      }
+    }
+    &.editor {
+      .p-editor {
+        .p-editor-toolbar {
+          display: none;
+        }
+        .ql-toolbar {
+          background-color: #8ba0c9;
+        }
+      }
+    }
+  }
+  &.modal {
+    label {
+      font-size: $font-size-12;
+      line-height: 17px;
+      letter-spacing: 0;
+      font-family: "heading-pro-treble-bold";
+      color: $color-1a1a29;
+    }
+    textarea {
+      background-color: $color-f5f6fa;
+      border: none;
+    }
+  }
+}

@@ -1,0 +1,13 @@
+@use "../utilities/variables" as *;
+
+div.p-checkbox.p-component {
+  .p-checkbox-box {
+    border: 1px solid rgba($text-disabled, 0.7) !important;
+  }
+  &.p-checkbox-checked {
+    .p-checkbox-box {
+      border: 1px solid rgba($secondary, 0.7) !important;
+      background: $secondary !important;
+    }
+  }
+}

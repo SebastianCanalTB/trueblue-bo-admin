@@ -1,0 +1,103 @@
+@use "../utilities/variables" as *;
+
+.p-accordion.general-accordion {
+  &.list {
+    .p-accordionpanel {
+      background-color: transparent !important;
+      border-top: 1px solid $text-disabled;
+      border-bottom: none !important;
+      &:last-child {
+        border-bottom: 1px solid $text-disabled !important;
+      }
+      &:not(.p-disabled).p-accordionpanel-active > .p-accordionheader {
+        background-color: transparent !important;
+      }
+      &.p-accordionpanel-active {
+        .p-accordioncontent-content {
+          background-color: transparent !important;
+        }
+      }
+    }
+    .p-accordionheader {
+      background-color: transparent;
+      font-family: "heading-pro-treble-bold";
+      color: $color-1a1a29 !important;
+      font-size: $font-size-14;
+      line-height: 24px;
+      &:hover {
+        color: $color-1a1a29 !important;
+      }
+      &:hover {
+        background-color: transparent !important;
+      }
+    }
+  }
+  &.summary-card {
+    .p-accordionpanel {
+      border: none !important;
+    }
+    .p-accordionheader {
+      color: $primary-1 !important;
+      display: flex;
+      font-family: "heading-pro-treble-book";
+      font-size: $font-size-12;
+      font-weight: 100;
+      gap: 7px;
+      justify-content: start;
+      margin: 0;
+      padding: 4px 0 !important;
+      .p-ink {
+        background: transparent !important;
+      }
+      .p-icon {
+        display: none !important;
+      }
+      &:hover {
+        color: $primary-1 !important;
+      }
+    }
+    .p-accordioncontent {
+      .p-accordioncontent-content {
+        padding: 0;
+        p {
+          font-family: "heading-pro-treble-book";
+          font-size: $font-size-12;
+          font-weight: 100;
+          color: $color-575e6b;
+        }
+      }
+    }
+    &.bar {
+      .p-accordionheader {
+        font-size: $font-size-14 !important;
+        padding: 6px 0 !important;
+      }
+      .p-accordioncontent {
+        .p-accordioncontent-content {
+          p {
+            font-size: $font-size-14 !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+.container-option {
+  width: 24px;
+  height: 24px;
+  .ic_arrow {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &.collapse {
+      background-color: rgb($text-disabled, 0.1);
+    }
+    &.expand {
+      background-color: rgb($secondary, 0.1);
+    }
+  }
+}

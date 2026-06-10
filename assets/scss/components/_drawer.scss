@@ -1,0 +1,22 @@
+@use "../utilities/variables" as *;
+
+.p-drawer.p-component.general-drawer {
+  &.activity-history {
+    width: 100%;
+    max-width: 690px;
+    .p-drawer-header {
+      padding: 20px 40px;
+      color: $color-1a1a29;
+      font-size: $font-size-20;
+      font-family: "heading-pro-treble-bold";
+    }
+    .p-drawer-content {
+      padding: 24px 40px;
+      overflow-y: auto;
+    }
+    .p-drawer-footer {
+      padding: 0 !important;
+      margin-top: 10px;
+    }
+  }
+}

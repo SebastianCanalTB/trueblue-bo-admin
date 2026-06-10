@@ -1,0 +1,13 @@
+.overlay-panel{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    span {
+        width: 124px;
+        height: 35px;
+        cursor: pointer;
+        &:hover {
+          background-color: #f3f5f9;
+        }
+      }
+}

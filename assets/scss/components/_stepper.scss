@@ -1,0 +1,94 @@
+@use "../utilities/variables" as *;
+.stepper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-left: 5px;
+
+  .step-container {
+    display: flex;
+    align-items: start;
+    position: relative;
+    height: 70px;
+    .text-circle {
+      display: flex;
+      position: relative;
+      align-items: center;
+      gap: 15px;
+      left: -19px;
+
+      .circle {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        background-color: #8ba0c9;
+        border: 2px solid #8ba0c9;
+        transition:
+          background-color 0.3s,
+          border-color 0.3s;
+      }
+
+      .circle.active {
+        width: 16px;
+        height: 16px;
+        left: 12px;
+        background-color: $primary-1;
+        border-color: $primary-1;
+      }
+
+      .circle.finished {
+        width: 10px;
+        height: 10px;
+        left: 15px;
+        background-color: $primary-1;
+        border-color: $primary-1;
+      }
+    }
+
+    .line-container {
+      height: 3rem;
+
+      .line {
+        width: 2px;
+        height: 78px;
+        position: absolute;
+        top: 6px;
+        left: 0;
+        margin-top: 5px;
+        background-color: #8ba0c9;
+        transition: background-color 0.3s;
+      }
+
+      .line.active {
+        background: linear-gradient(to bottom, $primary-1 50%, #8ba0c9 0 195px);
+      }
+
+      .line.finished {
+        background-color: $primary-1;
+      }
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 11px;
+      width: 147px;
+      margin-left: 48px;
+      color: #8ba0c9;
+    }
+
+    p.active {
+      color: $primary-1;
+      font-weight: bold;
+    }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+  }
+}

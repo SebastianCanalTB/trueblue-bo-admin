@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_18364" data-name="Rectángulo 18364" width="16" height="16" transform="translate(-6979 -22913)" fill="#3db5e6" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_65652" data-name="Grupo 65652" transform="translate(6979 22913)" clip-path="url(#clip-path)">
+    <path id="Layer_2" d="M8.233,2a6.233,6.233,0,1,0,6.233,6.233A6.252,6.252,0,0,0,8.233,2Zm0,9.35a.623.623,0,0,1,0-1.247.623.623,0,1,1,0,1.247Zm.623-2.493a.67.67,0,0,1-.623.623.67.67,0,0,1-.623-.623V8.42a.6.6,0,0,1,.436-.561l.436-.125a.545.545,0,0,0,.374-.561A.559.559,0,0,0,8.3,6.613H8.233a.77.77,0,0,0-.5.249.613.613,0,0,1-.873.187.7.7,0,0,1-.187-.935,1.836,1.836,0,0,1,1.5-.81h.062a1.809,1.809,0,0,1,1.808,1.808A1.69,1.69,0,0,1,8.857,8.857Z" transform="translate(-6979.233 -22913.234)" fill="#3db5e6"/>
+  </g>
+</svg>

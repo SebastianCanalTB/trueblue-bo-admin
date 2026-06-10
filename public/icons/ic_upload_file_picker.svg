@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="27" height="27" viewBox="0 0 27 27">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_16976" data-name="Rectángulo 16976" width="12" height="12" fill="#224177"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_66437" data-name="Grupo 66437" transform="translate(-42 -34)">
+    <g id="ic_image_fill" transform="translate(42 43)">
+      <path id="image_24dp_5F6368_FILL1_wght300_GRAD-25_opsz24" d="M149.114-794.73a1.777,1.777,0,0,1-1.305-.539,1.777,1.777,0,0,1-.539-1.305v-14.312a1.777,1.777,0,0,1,.539-1.305,1.777,1.777,0,0,1,1.305-.539h14.312a1.777,1.777,0,0,1,1.305.539,1.777,1.777,0,0,1,.539,1.305v14.312a1.777,1.777,0,0,1-.539,1.305,1.777,1.777,0,0,1-1.305.539Zm2.576-3.926h9.263a.438.438,0,0,0,.417-.251.435.435,0,0,0-.042-.489l-2.526-3.366a.449.449,0,0,0-.371-.183.444.444,0,0,0-.368.182l-2.625,3.4-1.751-2.219a.453.453,0,0,0-.365-.173.439.439,0,0,0-.363.182l-1.623,2.172a.415.415,0,0,0-.057.489A.439.439,0,0,0,151.69-798.656Z" transform="translate(-147.27 812.73)" fill="#224177"/>
+    </g>
+    <g id="ic_add" transform="translate(57 34)">
+      <g id="Enmascarar_grupo_52039" data-name="Enmascarar grupo 52039" clip-path="url(#clip-path)">
+        <path id="Trazado_113414_-_Contorno_-_Contorno" data-name="Trazado 113414 - Contorno - Contorno" d="M15.833,10.25A1.156,1.156,0,0,1,16.987,11.4v3.274h3.274a1.154,1.154,0,1,1,0,2.309H16.987v3.274a1.154,1.154,0,1,1-2.309,0V16.987H11.4a1.154,1.154,0,0,1,0-2.309h3.274V11.4A1.156,1.156,0,0,1,15.833,10.25Z" transform="translate(-9.833 -9.833)" fill="#224177"/>
+      </g>
+    </g>
+  </g>
+</svg>

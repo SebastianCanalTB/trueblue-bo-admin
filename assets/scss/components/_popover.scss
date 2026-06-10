@@ -1,0 +1,79 @@
+@use "../utilities/variables" as *;
+
+.p-popover.p-component {
+  border: none;
+  border-radius: 0;
+  box-shadow: 0px 3px 6px #00000029;
+  margin: 0;
+  &::before,
+  &::after {
+    border-width: 0;
+    margin-left: 0;
+    bottom: 0;
+    left: 0;
+    content: none;
+  }
+  &.detail-menu {
+    top: 190px !important;
+    border-radius: 4px;
+    .options-menu-detail {
+      padding: 5px 38px 5px 15px;
+      margin-left: 5px;
+      margin-right: 5px;
+      cursor: pointer;
+      &:first-child {
+        margin-top: 5px;
+      }
+      &:last-child {
+        margin-bottom: 5px;
+      }
+      &:hover {
+        background-color: rgba($text-disabled, 0.1);
+      }
+    }
+  }
+  .p-popover-content {
+    padding: 0;
+    .general-description {
+      background-color: rgba($text-disabled, 0.2);
+      padding: 18px 22px;
+    }
+
+    ul li.options-menu {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      cursor: pointer;
+      padding: 8px 30px 8px 20px;
+      margin-left: 8px;
+      &:first-child {
+        margin-top: 11px;
+      }
+      &:last-child {
+        margin-bottom: 11px;
+      }
+      img {
+        width: 18px;
+        height: 18px;
+      }
+      &:hover {
+        background-color: rgba($instruction, 0.1);
+        transition: ease-in-out 0.1s;
+        img {
+          &.edit-profile {
+            content: url("/icons/general/ic_edit_fill_menu.svg");
+          }
+          &.change-password {
+            content: url("/icons/general/ic_lock_fill_menu.svg");
+          }
+          &.logout {
+            content: url("/icons/general/ic_logout_menu.svg");
+          }
+        }
+        span {
+          color: $instruction;
+        }
+      }
+    }
+  }
+}

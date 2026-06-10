@@ -1,0 +1,27 @@
+@use "../utilities/variables" as *;
+
+.otp-input {
+  input {
+    width: 54px;
+    height: 62px;
+    font-size: 2.4em !important;
+    border-radius: 9px;
+    background: $color-white;
+    border: 1px solid $border-color-otp;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    &:focus {
+      border: 1px solid $secondary !important;
+    }
+    &:enabled:focus {
+      box-shadow: none;
+    }
+    &.error {
+      border: 1px solid $error-messages;
+    }
+    &:focus-visible {
+      outline: none !important;
+    }
+  }
+}

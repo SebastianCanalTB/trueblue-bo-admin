@@ -1,0 +1,67 @@
+@use "../utilities/variables" as *;
+
+.general-summary {
+  background-color: $color-white;
+  width: 390px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 80px 0;
+  height: 100vh;
+  overflow-y: auto;
+  display: grid;
+  place-items: center;
+  hr {
+    width: 100%;
+    border: 3px solid #f5f6fa;
+  }
+  .detail {
+    font-family: "heading-pro-treble-book";
+    font-size: $font-size-14;
+    color: $primary-1;
+    margin: 0;
+  }
+  .freq {
+    color: $color-1a1a29;
+    font-family: "heading-pro-treble-book";
+    font-size: $font-size-13;
+  }
+  .pet-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1px dashed $color-ededf1;
+  }
+  .pet-name {
+    color: $primary-1;
+    font-family: "heading-pro-treble-bold";
+    font-size: $font-size-16;
+  }
+  .add-pet {
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid $color-ededf1;
+    border-top: 3px solid $color-ededf1;
+    justify-content: center;
+    padding: 16px 0;
+  }
+  .total {
+    width: 100%;
+    border: 1px solid rgb($text-disabled, 0.7);
+  }
+  &.preview {
+    width: 430px;
+    @media (width <= 1200px) {
+      width: 390px;
+    }
+    &.edit-preview {
+      margin-top: 329px;
+      position: absolute;
+      min-height: 630px;
+      max-height: calc(100vh - 329px);
+      bottom: 0;
+      padding: 37px 0;
+    }
+  }
+}

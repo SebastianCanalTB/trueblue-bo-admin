@@ -1,0 +1,52 @@
+@use "../utilities/variables" as *;
+.general-radioButton {
+  .p-radiobutton-checked {
+    .p-radiobutton-box,
+    &:hover {
+      background: transparent !important;
+      border-color: $secondary !important;
+      .p-radiobutton-icon {
+        background: $secondary !important;
+      }
+    }
+  }
+  &.form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    label {
+      font-size: $font-size-12;
+      line-height: 17px;
+      letter-spacing: 0;
+      font-family: "heading-pro-treble-bold";
+      color: $color-1a1a29;
+    }
+    .content {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      justify-content: start;
+      label {
+        font-family: "heading-pro-treble-book";
+        font-style: normal;
+        font-weight: normal;
+        font-size: $font-size-14;
+        line-height: 24px;
+        letter-spacing: 0;
+        color: $color-575e6b;
+        margin: 0;
+      }
+    }
+    &.disabled {
+      .p-radiobutton.p-disabled.p-radiobutton-checked {
+        .p-radiobutton-box {
+          background: transparent !important;
+          border-color: $text-disabled !important;
+          .p-radiobutton-icon {
+            background: $text-disabled !important;
+          }
+        }
+      }
+    }
+  }
+}

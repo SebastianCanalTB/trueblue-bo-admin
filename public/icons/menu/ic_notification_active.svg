@@ -1,0 +1,10 @@
+<svg id="Componente_289_2" data-name="Componente 289 – 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_18367" data-name="Rectángulo 18367" width="16" height="16" transform="translate(-6979 -22913)" fill="#3db5e6" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_65655" data-name="Grupo 65655" transform="translate(6979 22913)" clip-path="url(#clip-path)">
+    <path id="notifications_24dp_5F6368_FILL1_wght300_GRAD-25_opsz24" d="M185.832-840.536a.465.465,0,0,1-.341-.141.465.465,0,0,1-.14-.342.47.47,0,0,1,.14-.343.463.463,0,0,1,.341-.142h.7v-5.032a3.812,3.812,0,0,1,.864-2.462,3.871,3.871,0,0,1,2.212-1.379v-.4a.8.8,0,0,1,.243-.59.81.81,0,0,1,.592-.241.813.813,0,0,1,.593.241.8.8,0,0,1,.244.59v.4A3.876,3.876,0,0,1,193.492-849a3.809,3.809,0,0,1,.865,2.462v5.032h.7a.466.466,0,0,1,.341.142.466.466,0,0,1,.143.343.462.462,0,0,1-.142.341.471.471,0,0,1-.343.14Zm4.609,1.88a1.175,1.175,0,0,1-.864-.357,1.179,1.179,0,0,1-.357-.864h2.443a1.175,1.175,0,0,1-.358.865A1.18,1.18,0,0,1,190.441-838.656Z" transform="translate(-7161.403 -22059.869)" fill="#3db5e6"/>
+  </g>
+</svg>

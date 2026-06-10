@@ -1,0 +1,66 @@
+// primevue
+@use "primeflex/primeflex.css";
+@use "primeicons/primeicons.css";
+
+// app css
+@use "utilities/variables";
+@use "components/input";
+@use "components/otp-input";
+@use "components/toast";
+@use "components/table";
+@use "components/button";
+@use "components/dropdown";
+@use "components/dialog";
+@use "components/datePicker";
+@use "components/accordion";
+@use "components/tabs";
+@use "components/drawer";
+@use "components/textarea";
+@use "components/selectButton";
+@use "components/summary";
+@use "components/stepper";
+@use "components/checkbox";
+@use "components/texts";
+@use "components/file-picker";
+@use "components/cardPlan";
+@use "components/radioButton";
+@use "components/chart";
+@use "components/panel";
+@use "components/popover";
+@use "components/overlayPanel";
+@use "components/previewCard";
+@use "components/card";
+@use "layouts/login";
+@use "layouts/default";
+@use "utilities/font";
+body {
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: 16px;
+  scroll-behavior: smooth;
+  font-family: "heading-pro-treble-regular";
+  .p-component {
+    font-size: 14px;
+    font-family: "heading-pro-treble-book";
+  }
+}
+
+button {
+  &:focus {
+    box-shadow: none !important;
+  }
+}
+p {
+  font-size: $font-size-14;
+  font-family: "heading-pro-treble-book";
+  color: $color-575e6b;
+}
+.pac-container {
+  z-index: 10000000 !important;
+}
+
+.primary-strong {
+  font-family: "heading-pro-treble-bold";
+  font-size: $font-size-12;
+  color: $color-575e6b;
+}

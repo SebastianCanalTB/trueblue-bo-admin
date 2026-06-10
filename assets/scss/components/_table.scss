@@ -1,0 +1,251 @@
+@use "../utilities/variables" as *;
+
+.app-container-table {
+  .table-project {
+    background-color: white;
+    cursor: default;
+    border: 1px solid $color-e6e6e6;
+    border-radius: 9px;
+    margin-bottom: 15px;
+    .p-datatable-header-cell {
+      background: $color-dadae3;
+    }
+    thead {
+      tr th span {
+        color: $color-1a1a29;
+        font-size: $font-size-12;
+        font-family: "heading-pro-treble-bold";
+        padding: 2px 0;
+      }
+      tr {
+        th {
+          border: none !important;
+        }
+        th:first-child {
+          border-radius: 8px 0 0 0;
+          padding-left: 40px;
+        }
+        th:last-child {
+          border-radius: 0 8px 0 0;
+          padding-right: 40px;
+        }
+      }
+    }
+
+    @each $color, $classes in $color-states {
+      @each $class in $classes {
+        &.#{$class} tr:hover {
+          background-color: rgb($color, 0.1);
+        }
+      }
+    }
+
+    .p-datatable-tbody > tr {
+      background: $color-white;
+    }
+    tbody {
+      padding: 10px !important;
+      a,
+      p,
+      span {
+        font-size: $font-size-12;
+        color: $color-575e6b;
+        &.status {
+          padding: 5px 8px;
+          border-radius: 5px;
+          width: fit-content;
+          margin: 9px 0 !important;
+
+          @each $color, $classes in $color-states {
+            @each $class in $classes {
+              &.#{$class} {
+                background-color: rgb($color, 0.1);
+                color: $color;
+              }
+            }
+          }
+        }
+        &.text-status {
+          text-align: center;
+          &.pending_payment {
+            color: $color-fc8a34;
+          }
+          &.paid {
+            color: $color-15a89d;
+          }
+          &.rejected {
+            color: $error-messages;
+          }
+          &.Inactivo {
+            background-color: rgb(87, 94, 107, 0.1);
+            color: #575e6b;
+          }
+        }
+        &.quantity {
+          color: $primary-1;
+          background: $primary-5;
+          width: fit-content;
+          padding: 6px 26px;
+          height: 32px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 16px;
+          font-family: "heading-pro-treble-bold";
+          margin: 9px 0 !important;
+        }
+        &.multiple-items {
+          font-family: "heading-pro-treble-book";
+          font-family: 12px;
+          color: #575e6b;
+          padding: 6px;
+        }
+        &.img-products {
+          background: #f5f6fa;
+          width: 73px;
+          height: 73px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      tr td {
+        border-bottom: 1px solid $color-e6e6e6 !important;
+        padding-top: 0;
+        padding-bottom: 0;
+        &:has(.quantity) {
+          justify-items: center;
+        }
+        &:has(.name) {
+          padding-left: 1rem !important;
+        }
+        &:has(.img-products) {
+          display: flex;
+          justify-content: center;
+          div {
+            background: #f5f6fa;
+            width: 73px;
+            height: 73px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 5px 0 5px 0;
+            border-radius: 9px;
+          }
+        }
+        .banner-img {
+          img,
+          video {
+            margin: 5px;
+            border-radius: 10px;
+            width: 130px;
+            height: 60px;
+            object-fit: cover;
+            object-position: center;
+          }
+        }
+      }
+      tr:last-child {
+        td {
+          border-bottom: none !important;
+        }
+        td:first-child {
+          border-radius: 0 0 0 8px;
+        }
+        td:last-child {
+          border-radius: 0 0 8px 0;
+        }
+      }
+      td {
+        &:has(.border) {
+          border-right: 1px solid $color-e6e6e6;
+        }
+        &:has(.not-border) {
+          border-right: none !important;
+        }
+      }
+      tr:hover {
+        background-color: #f7f7f7;
+      }
+      tr {
+        td:first-child {
+          padding-left: 40px;
+        }
+        td:last-child {
+          padding-right: 40px;
+        }
+      }
+    }
+
+    .color-p-black {
+      color: $color-25282b;
+      font-family: "heading-pro-treble-bold";
+    }
+    .color-p-black-secondary {
+      font-style: normal;
+      color: $color-25282b;
+      font-weight: normal;
+      font-size: $font-size-12;
+      line-height: 17px;
+      font-family: "heading-pro-treble-regular";
+    }
+    .rectangular-img {
+      max-width: 140px;
+      max-height: 68px;
+      border-radius: 5px;
+    }
+    .principal-title {
+      font-family: "heading-pro-treble-bold";
+      font-size: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      color: $instruction !important;
+      text-align: start;
+    }
+    .secondary-title {
+      font-family: "heading-pro-treble-regular";
+      font-size: 12px;
+      text-decoration: none;
+      font-weight: normal;
+      color: $instruction !important;
+    }
+    .title-primary-1 {
+      font-family: "heading-pro-treble-bold";
+      font-size: 12px;
+      font-style: normal;
+      font-weight: bold;
+      line-height: 17px;
+      color: $primary-1;
+    }
+    .text-truncated {
+      width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    #loading-text {
+      text-align: center;
+    }
+    .p-component-overlay {
+      background-color: rgba(162, 162, 162, 0.5);
+      i {
+        color: var(--primary-color);
+      }
+    }
+  }
+
+  .p-paginator {
+    background-color: transparent;
+    justify-content: flex-end;
+    .p-paginator-element {
+      background-color: white;
+      color: #000000;
+      font-weight: 500;
+    }
+    .p-highlight {
+      background: #ebebeb !important;
+      background-color: #ebebeb !important;
+      color: #000000 !important;
+    }
+  }
+}

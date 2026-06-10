@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211" height="99" viewBox="0 0 211 99">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_16976" data-name="Rectángulo 16976" width="8" height="8" fill="#2b7ee2"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_66474" data-name="Grupo 66474" transform="translate(0 -50)">
+    <g id="Grupo_66476" data-name="Grupo 66476" transform="translate(0 50)">
+      <g id="Rectángulo_16957" data-name="Rectángulo 16957" fill="rgba(43,126,226,0.1)" stroke="#2c7ee3" stroke-width="1" stroke-dasharray="4">
+        <rect width="211" height="99" rx="6" stroke="none"/>
+        <rect x="0.5" y="0.5" width="210" height="98" rx="5.5" fill="none"/>
+      </g>
+    </g>
+    <g id="Componente_629_52" data-name="Componente 629 – 52" transform="translate(95 91)">
+      <g id="ic_image_fill" transform="translate(0 7)">
+        <path id="image_24dp_5F6368_FILL1_wght300_GRAD-25_opsz24" d="M148.555-800.186a1.238,1.238,0,0,1-.91-.376,1.238,1.238,0,0,1-.375-.91v-9.974a1.239,1.239,0,0,1,.375-.91,1.239,1.239,0,0,1,.91-.375h9.974a1.239,1.239,0,0,1,.91.375,1.239,1.239,0,0,1,.376.91v9.974a1.238,1.238,0,0,1-.376.91,1.238,1.238,0,0,1-.91.376Zm1.8-2.736h6.455a.305.305,0,0,0,.291-.175.3.3,0,0,0-.029-.341l-1.761-2.346a.313.313,0,0,0-.258-.128.309.309,0,0,0-.257.127l-1.829,2.372-1.22-1.546a.315.315,0,0,0-.254-.12.306.306,0,0,0-.253.127l-1.131,1.514a.289.289,0,0,0-.04.341A.306.306,0,0,0,150.351-802.922Z" transform="translate(-147.27 812.73)" fill="#2b7ee2"/>
+      </g>
+      <g id="ic_add" transform="translate(10)">
+        <g id="Enmascarar_grupo_52039" data-name="Enmascarar grupo 52039" clip-path="url(#clip-path)">
+          <path id="Trazado_113414_-_Contorno_-_Contorno" data-name="Trazado 113414 - Contorno - Contorno" d="M14.141,10.25a.805.805,0,0,1,.8.8v2.282h2.282a.8.8,0,1,1,0,1.609H14.945v2.282a.8.8,0,1,1-1.609,0V14.945H11.054a.8.8,0,0,1,0-1.609h2.282V11.054A.805.805,0,0,1,14.141,10.25Z" transform="translate(-9.959 -9.959)" fill="#2b7ee2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,224 @@
+@use "../utilities/variables" as *;
+
+.general-dropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  &.solo-login {
+    label {
+      font-size: $font-size-16;
+      font-family: "app-font-medium";
+      color: $color-1a1a29;
+    }
+
+    .p-select {
+      background: $color-f5f6fa;
+      border-radius: 4px;
+      border: none;
+      &::placeholder {
+        font-size: $font-size-16;
+        color: $color-8a8aa3;
+      }
+
+      .p-select-label {
+        padding: 12px 15px;
+        .p-placeholder {
+          font-size: $font-size-16;
+          color: $color-8a8aa3;
+        }
+      }
+    }
+  }
+  &.form {
+    label {
+      font-size: $font-size-12;
+      line-height: 17px;
+      letter-spacing: 0;
+      font-family: "heading-pro-treble-bold";
+    }
+    .p-select {
+      border-radius: 4px;
+      border: none;
+      box-shadow: none;
+      background-color: $color-white;
+      height: 36px;
+      .p-select-label {
+        align-items: center;
+        color: $color-575e6b;
+        display: flex;
+        font-size: $font-size-14;
+        padding: 12px 15px;
+        &.p-placeholder {
+          color: $text-disabled;
+        }
+      }
+      &:not(.p-disabled).p-focus {
+        border: 1px solid $secondary !important;
+      }
+    }
+    &.disabled {
+      .p-select {
+        background-color: $color-ededf1 !important;
+      }
+    }
+    &.dialog {
+      .p-select {
+        background-color: $color-f5f6fa !important;
+      }
+    }
+  }
+  &.paginator {
+    .p-select {
+      border-radius: 8px;
+      border: 1px solid $color-black-3 !important;
+      .p-select-label {
+        color: $color-1a1a29;
+        padding: 8px 15px;
+      }
+      &:not(.p-disabled).p-focus {
+        border: 1px solid $color-black-3 !important;
+      }
+    }
+  }
+  &.detail-status {
+    .p-select {
+      width: fit-content;
+      border: none;
+      box-shadow: none;
+      border-radius: 4px;
+      height: 25px;
+      font-size: $font-size-13;
+      span {
+        color: $color-white;
+        padding: 4px 8px 3px 8px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .p-select-dropdown {
+        color: $color-white;
+      }
+      &.created,
+      &.pending_payment {
+        background-color: $color-fc8a34;
+      }
+      &.in_preparation {
+        background-color: $color-13a864;
+      }
+      &.on_the_way {
+        background-color: $secondary;
+      }
+      &.paused {
+        background-color: $info-messages;
+      }
+      &.paid,
+      &.delivered,
+      &.active {
+        background-color: $confirmation-messages;
+      }
+      &.inactive {
+        background-color: $color-575e6b;
+      }
+      &.returned,
+      &.cancelled {
+        background-color: $error-messages;
+      }
+      &.to_refund {
+        background-color: rgb($color-15a8a8, 0.1);
+        .p-select-label {
+          color: $color-15a8a8;
+        }
+        .p-select-dropdown {
+          color: $color-15a8a8 !important;
+        }
+      }
+    }
+  }
+  &.filter {
+    .p-select {
+      border: 1px solid $color-black-3;
+      border-radius: 6px;
+      height: 40px;
+      font-family: "heading-pro-treble-book";
+      .p-select-label {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        font-family: "heading-pro-treble-book";
+        &.p-placeholder {
+          font-size: $font-size-14;
+          color: $text-disabled;
+          font-family: "heading-pro-treble-book";
+        }
+      }
+      &:hover {
+        border: 1px solid $color-black-3;
+      }
+      &:not(.p-disabled).p-focus {
+        border: 1px solid $color-black-3;
+      }
+    }
+  }
+  &.detail-status-payment {
+    &.table {
+      .p-select {
+        width: fit-content;
+        border: none;
+        box-shadow: none;
+        border-radius: 13px;
+        height: 26px;
+        width: 112px;
+        font-size: $font-size-13;
+        span {
+          padding: 4px 8px 3px 8px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        &.paid {
+          background-color: $confirmation-messages;
+        }
+        &.inactive {
+        }
+        .p-select-dropdown {
+          .icon-dropdown {
+            font-size: 12px;
+            &.paid {
+              color: $color-white;
+            }
+            &.inactive {
+              color: $color-gray-1;
+            }
+          }
+        }
+      }
+      &.paid {
+        span {
+          color: $color-white;
+        }
+      }
+      &.inactive {
+        span {
+          padding-left: 18px;
+          color: $color-gray-1;
+        }
+      }
+    }
+  }
+}
+.p-select-list-container {
+  ul.p-select-list:has(.selected-option) {
+    li:has(.not-option) {
+      padding: 0;
+    }
+    li {
+      &.p-select-option-selected {
+        background-color: $secondary-4;
+        color: #2896c2;
+        span {
+          color: #334155 !important;
+        }
+      }
+    }
+  }
+}

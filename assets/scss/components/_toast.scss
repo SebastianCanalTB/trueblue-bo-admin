@@ -1,0 +1,87 @@
+@use "../utilities/variables" as *;
+
+.p-toast.p-toast-bottom-center {
+  bottom: 0 !important;
+  width: max-content;
+}
+.p-toast-message {
+  margin: 0 !important;
+  height: 60px !important;
+  border-radius: 16px 16px 0px 0px !important;
+  color: $color-white !important;
+  font-size: $font-size-13 !important;
+  .p-toast-message-content {
+    position: relative;
+    padding: 22px 40px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .p-toast-message-icon {
+    display: none !important;
+  }
+  .p-toast-close-button {
+    display: none !important;
+  }
+  .p-toast-detail {
+    font-weight: 100 !important;
+    margin: 0 !important;
+  }
+  .icon-content {
+    width: fit-content;
+    display: block;
+    &::before {
+      content: "";
+      width: 18px;
+      height: 18px;
+      position: absolute;
+      top: 57%;
+      transform: translateY(-55%);
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+  }
+  .p-toast-message-icon {
+    width: 60px;
+    display: block;
+    &::before {
+      content: "";
+      width: 30px;
+      height: 30px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+  }
+  .p-toast-message-text {
+    margin-left: 22px;
+  }
+}
+.p-toast-message-error {
+  display: flex;
+  background: $error-messages !important;
+  border: none !important;
+  .icon-content::before {
+    background-image: url("/icons/ic_alert_white.svg");
+  }
+  .p-toast-detail {
+    color: #f4f4f7 !important;
+  }
+}
+
+.p-toast-message-success {
+  display: flex;
+  background: $confirmation-messages !important;
+  border: none !important;
+  .icon-content::before {
+    background-image: url("/icons/Ic_check.svg");
+  }
+  .p-toast-detail {
+    color: $color-white !important;
+  }
+}

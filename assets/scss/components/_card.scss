@@ -1,0 +1,243 @@
+@use "../utilities/variables" as *;
+
+.preview-information {
+  .preview-card-container {
+    &.banner {
+      margin-top: 30px;
+      .preview-card {
+        width: 357px;
+        border-radius: 16px;
+        min-height: 350px;
+        height: 100%;
+        border: none;
+        &.change-card {
+          min-height: 160px !important;
+        }
+        .p-card-header {
+          position: unset;
+          width: 100%;
+          height: 100%;
+          min-height: 189px;
+          .background-message {
+            height: 100%;
+            min-height: 189px;
+            background-color: #e2f0f9;
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 16px 16px 0px 0px;
+            .preview-image-placeholder {
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              align-items: center;
+              gap: 10px;
+              margin-top: 40px;
+              .preview-placeholder-text {
+                font-size: 14px;
+                text-align: center;
+                font-family: "heading-pro-treble-book";
+                color: #8ba0c9;
+              }
+            }
+          }
+          .preview-image-wrapper {
+            height: 189px;
+            width: 100%;
+            border-radius: 16px 16px 0px 0px;
+            .preview-image-placeholder {
+              border-radius: 16px 16px 0px 0px;
+              width: 100%;
+              min-height: 189px;
+            }
+          }
+        }
+        .p-card-body {
+          padding: 24px;
+          gap: 1rem;
+          .p-card-content {
+            margin: 0;
+            justify-content: center;
+            text-align: center;
+            gap: 10px;
+            p {
+              margin: 0;
+            }
+          }
+          .p-card-footer {
+            position: unset;
+            width: 100%;
+            height: 46px;
+            border-radius: 0px 0px 23px 23px;
+            border: none;
+          }
+        }
+      }
+    }
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 130px;
+    .preview-card {
+      position: relative;
+      width: 258px;
+      border-radius: 23px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      min-height: 319px;
+      .p-card-header {
+        padding: 0;
+        position: absolute;
+        top: -125px;
+        left: 18%;
+        border-radius: 6px;
+        .preview-image-wrapper {
+          width: 170px;
+          height: 170px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          overflow: hidden;
+          border-radius: 6px;
+          .preview-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          }
+          .preview-image-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 17px;
+            width: 127px;
+            height: 127px;
+            color: $text-disabled;
+            font-size: 12px;
+            background-color: #e8ecf4;
+            .preview-placeholder-text {
+              font-size: 12px;
+              text-align: center;
+              font-family: "heading-pro-treble-bold";
+            }
+          }
+        }
+      }
+      .p-card-body {
+        height: 100%;
+        .p-card-content {
+          margin: 28px 0;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          p {
+            overflow-wrap: break-word;
+          }
+          .title {
+            font-family: "heading-pro-treble-regular";
+            color: #1a1a29;
+            font-size: 18px;
+            margin-bottom: 6px;
+            margin-top: 0px;
+          }
+
+          .complementary-image {
+            width: 100%;
+            position: absolute;
+            left: 0px;
+            bottom: 46px;
+            height: 112px;
+            .preview-image {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+            }
+            .preview-image-complementary-placeholder {
+              width: 100%;
+              display: flex;
+              justify-content: center;
+              flex-direction: column;
+              align-items: center;
+              height: 100%;
+              background-color: #e8ecf4;
+              .preview-placeholder-text {
+                font-size: 13px;
+                text-align: center;
+                font-family: "heading-pro-treble-bold";
+                color: #8ba0c9;
+              }
+            }
+          }
+        }
+        .p-card-footer {
+          bottom: 0px;
+          position: absolute;
+          width: 100%;
+          height: 46px;
+          left: 0;
+          background-color: rgba($secondary, 0.2);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 0px 0px 23px 23px;
+          .add-product {
+            margin-left: 20px;
+            font-size: 14px;
+            color: $secondary;
+            font-family: "heading-pro-treble-bold";
+          }
+        }
+      }
+    }
+  }
+}
+.card-protein {
+  background-color: $color-white;
+  padding: 0 22px 22px 22px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba($text-disabled, 76%);
+  display: flex;
+  flex-direction: column;
+  &.recommended {
+    border: 1px solid $secondary;
+    box-shadow: 0px 3px 6px #00000029;
+  }
+  .option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: end;
+    margin: 7px 7px 4px 7px;
+    span {
+      background-color: #2b7ee2;
+      padding: 5px 8px;
+      border-radius: 16px;
+      width: fit-content;
+      .title {
+        font-family: "heading-pro-treble-book";
+        font-size: 11px;
+        margin: 0;
+        color: $color-white;
+      }
+    }
+  }
+  .general-information {
+    display: flex;
+    gap: 38px;
+    .detail {
+      font-family: "heading-pro-treble-regular";
+      font-size: $font-size-12;
+      color: $secondary;
+      margin-left: 8px;
+      cursor: pointer;
+    }
+    img {
+      width: 68px;
+      height: 76px;
+      object-fit: cover;
+    }
+  }
+}

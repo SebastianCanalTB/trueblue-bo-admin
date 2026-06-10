@@ -1,0 +1,51 @@
+@use "../utilities/variables" as *;
+
+.card {
+  background-color: $color-white;
+  padding: 0 22px 22px 22px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba($text-disabled, 76%);
+  display: flex;
+  flex-direction: column;
+  &.recommended {
+    border: 1px solid $secondary;
+    box-shadow: 0px 3px 6px #00000029;
+  }
+  .option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: end;
+    margin: 7px 7px 4px 7px;
+    span {
+      background-color: #2b7ee2;
+      padding: 5px 8px;
+      border-radius: 16px;
+      width: fit-content;
+      .title {
+        font-family: "heading-pro-treble-book";
+        font-size: 11px;
+        margin: 0;
+        color: $color-white;
+      }
+    }
+  }
+  .general-information {
+    display: flex;
+    gap: 38px;
+    .detail {
+      font-family: "heading-pro-treble-regular";
+      font-size: $font-size-12;
+      color: $secondary;
+      margin-left: 8px;
+      cursor: pointer;
+    }
+    img {
+      width: 68px;
+      height: 76px;
+      object-fit: cover;
+    }
+  }
+}

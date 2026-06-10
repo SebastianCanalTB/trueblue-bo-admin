@@ -1,0 +1,10 @@
+<svg id="Componente_279_2" data-name="Componente 279 – 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_18359" data-name="Rectángulo 18359" width="16" height="16" transform="translate(-6979 -22913)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Enmascarar_grupo_52099" data-name="Enmascarar grupo 52099" transform="translate(6979 22913)" clip-path="url(#clip-path)">
+    <path id="_3c88dbdf1c4b6f9e14b81a26ec7d7c18" data-name="3c88dbdf1c4b6f9e14b81a26ec7d7c18" d="M15.267,7.528a.622.622,0,0,0-.531-.73l-3.781-.531L9.231,2.818a.518.518,0,0,0-.265-.265.671.671,0,0,0-.929.265L6.378,6.267,2.6,6.8a.4.4,0,0,0-.4.2.641.641,0,0,0,0,.929l2.72,2.653L4.255,14.36a.841.841,0,0,0,.066.4.671.671,0,0,0,.929.265l3.383-1.791,3.383,1.791a.5.5,0,0,0,.332.066h.133a.688.688,0,0,0,.531-.8l-.663-3.781,2.72-2.653A.365.365,0,0,0,15.267,7.528Z" transform="translate(-6979.513 -22913.789)" fill="#fff"/>
+  </g>
+</svg>

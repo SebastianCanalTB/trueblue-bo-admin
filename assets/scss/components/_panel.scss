@@ -1,0 +1,28 @@
+@use "../utilities/variables" as *;
+.menu-summary {
+  background-color: $color-white;
+  max-width: 300px;
+  width: 100%;
+  .menu {
+    display: flex;
+    color: $primary-1;
+    flex-direction: column;
+    padding: 10px;
+    span {
+      padding: 8px;
+      cursor: pointer;
+      font-family: "heading-pro-treble-book";
+      font-size: $font-size-14;
+      &:first-child {
+        color: $color-575e6b;
+        font-size: $font-size-14;
+      }
+      &:last-child {
+        border: none;
+      }
+      &:hover {
+        background-color: #f3f5f9;
+      }
+    }
+  }
+}

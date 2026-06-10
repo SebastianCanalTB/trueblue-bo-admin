@@ -1,0 +1,99 @@
+@use "../utilities/variables" as *;
+
+.general-dialog {
+  background: $color-white !important;
+  border-radius: 16px !important;
+  .p-dialog-header {
+    padding: 26px 24px 15px 24px;
+    position: relative;
+    .title-dialog {
+      margin: 0;
+      color: $color-1a1a29;
+      font-family: "app-font-semibold";
+      font-size: $font-size-24;
+    }
+    .title {
+      font-family: "heading-pro-treble-bold";
+      font-size: 17px;
+      line-height: 25px;
+      color: $primary-1;
+      margin: 0;
+    }
+    .close-modal {
+      position: absolute !important;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 12px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      i {
+        color: $color-575e6b;
+      }
+    }
+  }
+
+  .p-dialog-content {
+    padding: 0 24px;
+    padding-bottom: 24px;
+  }
+  .p-dialog-header-actions {
+    display: none;
+  }
+}
+
+.general-dialog.cropper-image {
+  .cropper {
+    .vue-advanced-cropper {
+      height: 301px;
+      background: white;
+      .vue-advanced-cropper__background,
+      .vue-advanced-cropper__foreground {
+        background: white;
+      }
+      &.vue-bounding-box, 
+      .vue-rectangle-stencil__bounding-box {
+        border: solid 2px #707070;
+        border-radius: 16px;
+      }
+      &.vue-handler-wrapper__draggable, .vue-simple-handler{
+        background: transparent;
+        border: transparent;
+        display: hidden;
+      }
+      &.vue-preview, .vue-preview--fill{
+        border-radius: 16px;
+      }
+    }
+
+  }
+  .zoom-cropper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    .minus,
+    .add {
+      width: 16px;
+      cursor: pointer;
+    }
+    .porcentage {
+      width: calc(100% - 64px);
+      .p-slider {
+        background: rgb($secondary, 0.2);
+        .p-slider-range {
+          background: $secondary !important;
+        }
+        .p-slider-handle {
+          background: $secondary !important;
+          &::before {
+            background: $secondary !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+.p-dialog-mask.p-overlay-mask {
+  background: rgba($color-black, 0.7) !important;
+}

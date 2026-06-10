@@ -1,0 +1,234 @@
+@use "../utilities/variables" as *;
+
+.app-wraper {
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  background: $color-f5f6fa;
+  .menu-aplication {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    .menu-aplication-content {
+      display: flex;
+      flex-direction: column;
+      background: $primary-1;
+      height: 100vh;
+      width: 58px;
+      padding: 21px 0;
+      transition: all 0.1s ease-out;
+
+      .menu-header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 50px;
+        margin-top: 20px;
+        .logo-menu {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          .hidden-img {
+            display: none;
+          }
+          .burgerMenu {
+            width: 18px;
+            height: 23px;
+          }
+          .logo {
+            object-fit: contain;
+            height: 23px;
+          }
+          h1 {
+            display: none;
+            color: white;
+            margin-top: 0;
+          }
+        }
+      }
+      .menu-content {
+        height: calc(100% - 100px);
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        .item-menu {
+          position: relative;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 14px 0;
+          text-decoration: none;
+          &.router-link-active {
+            background: $color-f5f6fa;
+            width: 100%;
+            span {
+              display: block;
+              font-family: "heading-pro-treble-bold";
+              color: $color-1a1a29 !important;
+              font-size: $font-size-12;
+            }
+            &::after {
+              content: "";
+              position: absolute;
+              top: -12px;
+              right: 0;
+              background-image: url("/icons/menu/curva_superior.svg");
+              z-index: 100;
+              width: 14px;
+              height: 12px;
+            }
+
+            &::before {
+              content: "";
+              position: absolute;
+              bottom: -12px;
+              right: 0;
+              background-image: url("/icons/menu/curva_inferior.svg");
+              z-index: 100;
+              width: 14px;
+              height: 12px;
+            }
+          }
+          .item-menu-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            img {
+              width: 20px;
+              height: 21px;
+              object-fit: contain;
+            }
+            span {
+              display: none;
+              font-family: "app-font-medium";
+              font-size: 1rem;
+              color: $color-white;
+              text-wrap: nowrap;
+            }
+          }
+        }
+      }
+    }
+
+    &.add-hover-menu {
+      position: fixed;
+      z-index: 1000;
+      width: 100%;
+      height: 100%;
+      .menu-aplication-content {
+        width: 240px;
+        position: sticky;
+        transition: all 0.1s ease-out;
+        .menu-header {
+          .logo-menu {
+            .hidden-img {
+              display: block;
+              margin-left: 28px;
+            }
+            .not-hidden {
+              display: none;
+            }
+            h1 {
+              display: block;
+            }
+          }
+        }
+        .menu-content {
+          .item-menu {
+            padding: 14px 0 14px 24px;
+            justify-content: flex-start;
+            .item-menu-content {
+              span {
+                display: block;
+                font-family: "heading-pro-treble-bold";
+                color: $color-white;
+                font-size: $font-size-12;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .main-application {
+    width: calc(100vw - 58px);
+    height: 100%;
+    background-color: #fafafa;
+    .nav-application {
+      position: fixed;
+      z-index: 10;
+      display: flex;
+      box-shadow: none !important;
+      justify-content: space-between;
+      align-items: center;
+      width: calc(100vw - 58px);
+      height: 62px;
+      padding: 0 40px;
+      background: $color-white;
+      box-shadow: 0px 2px 3px #0d056a0d;
+      .title-page-container {
+        span {
+          color: $primary-1;
+        }
+        .title {
+          margin: 0px;
+        }
+      }
+
+      .user-nav-section {
+        display: flex;
+        align-items: center;
+        .user-name {
+          color: $color-black-2 !important;
+          font-family: "heading-pro-treble-book";
+          font-size: $font-size-15;
+          margin: 0 8px 0 32px;
+        }
+        .notification-section-nav {
+          cursor: pointer;
+          background: rgb($color-gray-1, 0.2);
+          position: relative;
+          padding: 7px 8px;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+    }
+
+    .content-application {
+      min-height: 100vh;
+      padding-top: 70px;
+      background-color: #f5f6fa;
+      .content-page {
+        padding: 35px 40px;
+        .general-filter {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          gap: 1rem;
+          margin-bottom: 1rem;
+          .filter-section {
+            display: flex;
+            gap: 8px;
+          }
+        }
+        .id-titles {
+          color: $color-575e6b;
+          font-size: $font-size-18;
+          font-family: "heading-pro-treble-bold";
+        }
+      }
+    }
+
+    &.hover-menu {
+      width: calc(100vw - 58px);
+    }
+  }
+}

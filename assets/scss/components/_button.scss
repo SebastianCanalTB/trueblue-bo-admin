@@ -1,0 +1,264 @@
+@use "../utilities/variables" as *;
+
+.app-general-button {
+  border-radius: 26px !important;
+  padding: 11px 0;
+  outline: none !important;
+
+  .p-button-label {
+    font-size: $font-size-14;
+    letter-spacing: 0.16px;
+    font-family: "heading-pro-treble-regular";
+  }
+
+  &.dialog-button-full {
+    border-radius: 0px 0px 16px 16px;
+  }
+  &.options {
+    height: 27px;
+    background-color: rgba($color-575e6b, 0.1);
+    color: $color-575e6b;
+    border: none;
+    padding: 8px 16px;
+    &.active {
+      background-color: $secondary !important;
+      color: $color-white !important;
+      &:hover {
+        background-color: $secondary !important;
+        color: $color-white !important;
+      }
+    }
+    &:hover {
+      background-color: rgba($color-575e6b, 0.1) !important;
+      color: $color-575e6b !important;
+      border: none !important;
+    }
+  }
+  &.app-btn-transparent {
+    border-radius: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    &:hover {
+      background: transparent !important;
+      border-color: transparent !important;
+    }
+    &.label-gray {
+      .p-button-label {
+        color: #8ba0c9;
+      }
+      .p-button-icon {
+        color: #8ba0c9;
+      }
+    }
+    &.label-primary{
+      .p-button-label {
+        color: $primary-1;
+      }
+      .p-button-icon {
+        color: $primary-1;
+      }
+    }
+  }
+  &.app-btn-add-pet {
+    width: 245px;
+    padding: 12px 40px;
+    background-color: $secondary-4 !important;
+    border: $secondary-4 !important;
+    .p-button-icon {
+      color: $secondary;
+    }
+    &:hover {
+      background: $secondary-4 !important;
+      border-color: $secondary-4 !important;
+    }
+    .p-button-label {
+      color: $secondary;
+    }
+  }
+  &.app-btn-questions {
+    background: transparent !important;
+    border-color: #ededf1 !important;
+    padding: 7px 10px !important;
+    color: $primary-1;
+    font-size: 12px;
+    font-family: "heading-pro-treble-regular";
+    span {
+      color: #575e6b !important;
+      border-right: 1px solid #ededf1 !important;
+      padding-right: 12px;
+      font-size: 14px !important;
+    }
+    &:hover {
+      background: transparent !important;
+      border-color: $primary-1 !important;
+      color: $primary-1;
+    }
+  }
+  &.app-btn-primary {
+    background: $primary-1 !important;
+    border-color: $primary-1 !important;
+    &:hover {
+      background: $primary-1 !important;
+      border-color: $primary-1 !important;
+    }
+    .p-button-label {
+      color: $color-white !important;
+    }
+    &.deleted {
+      background-color: $error-messages !important;
+      border-color: $error-messages !important;
+    }
+  }
+  &.app-btn-secondary {
+    background: transparent !important;
+    border-color: transparent !important;
+    border-radius: 0 !important;
+    &:hover {
+      background: transparent !important;
+      border-color: transparent !important;
+    }
+    &,
+    &:hover,
+    .p-button-label {
+      font-family: "heading-pro-treble-regular";
+      font-style: normal;
+      font-weight: normal;
+      font-size: $font-size-14;
+      line-height: 19px;
+      letter-spacing: 0;
+      color: $primary-1 !important;
+    }
+  }
+  &.app-btn-back {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 0 !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    &:hover {
+      background: none !important;
+      border-color: transparent !important;
+    }
+    .p-button-label {
+      color: $primary-1;
+    }
+    .p-button-icon-left {
+      color: $primary-1;
+    }
+  }
+  &.download {
+    background: rgba($secondary, 0.2) !important;
+    border: none;
+    color: $secondary !important;
+    padding: 8px 16px;
+    &:hover {
+      background: rgba($secondary, 0.2) !important;
+      border: none !important;
+    }
+  }
+  &.app-btn-cancel {
+    background: transparent !important;
+    border-color: transparent !important;
+    &:hover {
+      background: transparent !important;
+      border-color: transparent !important;
+    }
+    .p-button-label {
+      color: $text-disabled !important;
+    }
+  }
+  &.send {
+    background-color: $color-96d9e9 !important;
+    border-color: $color-96d9e9 !important;
+    padding: 7px 10px !important;
+    &:hover {
+      background-color: $color-96d9e9 !important;
+      border-color: $color-96d9e9 !important;
+    }
+    .p-button-label {
+      color: $primary-1 !important;
+    }
+  }
+  &.app-btn-black-border {
+    background: transparent !important;
+    border-color: $color-black-1 !important;
+    &:hover {
+      background: transparent !important;
+      border-color: $color-black-1 !important;
+    }
+    .p-button-label {
+      color: $color-black-1;
+    }
+  }
+  &.app-btn-input {
+    background-color: rgba($primary-1, 0.2) !important;
+    border: none !important;
+    border-radius: 20px !important;
+    width: fit-content;
+    padding: 0 11px;
+    color: $primary-1;
+    &:hover {
+      background-color: rgba($primary-1, 0.2) !important;
+      color: $primary-1 !important;
+      border: none !important;
+    }
+    .p-button-label {
+      color: $primary-1 !important;
+    }
+  }
+  &.app-btn-disabled {
+    background: $button-disabled-color !important;
+    border-color: $button-disabled-color !important;
+    opacity: 100 !important;
+    &:hover {
+      background: $button-disabled-color !important;
+      border-color: $button-disabled-color !important;
+    }
+    .p-button-label {
+      color: $text-disabled;
+      font-family: "heading-pro-treble-book";
+    }
+    span.p-button-icon.pi.pi-arrow-left {
+      color: $primary-1 !important;
+      font-weight: bold;
+    }
+  }
+  &.app-btn-quantity {
+    width: 28px;
+    height: 28px;
+    &.minus {
+      background-color: $secondary-4 !important;
+      border-color: $secondary-4 !important;
+      &:hover {
+        background-color: $secondary-4 !important;
+        border-color: $secondary-4 !important;
+      }
+      .p-button-icon {
+        color: $secondary-1 !important;
+      }
+    }
+    &.plus {
+      background-color: $secondary-1 !important;
+      border-color: $secondary-1 !important;
+      &:hover {
+        background-color: $secondary-1 !important;
+        border-color: $secondary-1 !important;
+      }
+    }
+  }
+  &.app-btn-retry-payment {
+    background: $primary-1 !important;
+    border-color: $primary-1 !important;
+    height: 25px;
+    width: 25px;
+    border-radius: 50% !important;
+    &:hover {
+      background: $primary-1 !important;
+      border-color: $primary-1 !important;
+    }
+    .p-button-icon {
+    }
+  }
+}

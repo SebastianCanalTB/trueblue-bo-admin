@@ -1,0 +1,80 @@
+@use "../utilities/variables" as *;
+
+.p-tabs.p-component.general-tabs {
+  &.summary {
+    .p-tablist-tab-list {
+      background: transparent !important;
+      button {
+        font-family: "heading-pro-treble-bold";
+        font-size: $font-size-12;
+        color: $color-575e6b;
+        justify-content: center;
+        border: none;
+      }
+      .p-tab-active {
+        color: $secondary;
+        border: none;
+      }
+      .p-tablist-active-bar {
+        display: none;
+      }
+      .item-tab {
+        padding-right: 1rem;
+        .tab-division {
+          display: none;
+        }
+        &.table {
+          padding-right: 70px;
+        }
+        &:has(.p-tab-active) {
+          .tab-division {
+            display: block;
+            background-color: $secondary;
+            width: 78px;
+            margin-bottom: 0;
+            margin-top: 0;
+            height: 3px;
+            border: none;
+          }
+        }
+      }
+    }
+    .p-tabpanels {
+      background: transparent;
+      padding: 14px 0;
+      .p-tabpanel{
+          .information {
+    background-color: $color-white;
+    border-radius: 14px;
+    &.only {
+      padding: 25px 27px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      padding: 24px 26px;
+      border-bottom: 1px solid rgba($text-disabled, 0.5);
+      &.last-item {
+        border: none;
+      }
+      .highlighted {
+        font-family: "heading-pro-treble-bold";
+        color: $instruction;
+        font-size: $font-size-12;
+        margin-top: 0;
+      }
+    }
+  }
+      }
+    }
+    &.product {
+      .p-tabpanels {
+        padding: 0;
+      }
+    }
+  }
+}
